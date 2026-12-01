@@ -283,7 +283,7 @@ publications:
   - title: Improving adversarial transferability with pre-deep search of initial momentum
     link: "#"
     authors: <b>Zheng, Desheng</b>, Shuntian Zheng, Yong Zhou, Yaoxin Duan, Fan Min, and Wuping Ke
-    conference: Expert Systems with Applications, 2027. (CCF-C, CAS Zone 1, Top)
+    conference: Expert Systems with Applications, 2027. (CAS Zone 1, Top)
 
   - title: Enhancing Adversarial Transferability by Resolving Gradient Conflicts in Multi-Input Transformations
     link: "#"
@@ -293,27 +293,27 @@ publications:
   - title: Improving the transferability of adversarial examples through neighborhood attribution
     link: "#"
     authors: Ke, Wuping, <b>Desheng Zheng*</b>, Xiaoyu Li, Yuanhang He, Tianyu Li, and Fan Min
-    conference: Knowledge-Based Systems, 2024. (CCF-C, CAS Zone 1, Top)
+    conference: Knowledge-Based Systems, 2024. (CAS Zone 1, Top)
 
   - title: Noise-robust multivariate time series anomaly detection via importance awareness
     link: "#"
     authors: Wuping Ke, Guowu Yang, Yan Du, Liyuan Wang, Fumin Feng, Shuhang Gu, <b>Desheng Zheng</b>
-    conference: Knowledge-Based Systems, 2026. (CCF-C, CAS Zone 1, Top)
+    conference: Knowledge-Based Systems, 2026. (CAS Zone 1, Top)
 
   - title: Rethinking the Effect of Unimodal Labels in Multimodal Sentiment Analysis
     link: "#"
     authors: Lingli Zhang, Tianrui Li, Baiyu Lu, Junlin Fang, <b>Desheng Zheng</b>, Wei Zhou, Weide Liu, Fengmao Lv
-    conference: ACM Transactions on Multimedia Computing, Communications, and Applications, 2026. (CCF-B)
+    conference: ACM Transactions on Multimedia Computing, Communications, and Applications, 2026.
 
   - title: Regression-based multisource conditional domain adaptation for policy outcome prediction
     link: "#"
     authors: Qi Chang, Caijia Zhu, Liang Wu, Wei Lan, <b>Desheng Zheng</b>, Fengmao Lv
-    conference: Neural Networks, 2026. (CCF-B)
+    conference: Neural Networks, 2026.
 
   - title: Large Language Models Meet Contrastive Learning Zero-Shot Emotion Recognition Across Languages
     link: "#"
     authors: Heqing Zou, Fengmao Lv, <b>Desheng Zheng</b>, Eng Siong Chng, Deepu Rajan
-    conference: ICME, 2025. (CCF-B)
+    conference: ICME, 2025.
 
   - title: "Automatic segmentation of target volume of breast radiotherapy on CT using MSR-UNet: A multicenter study"
     link: "#"
@@ -323,7 +323,7 @@ publications:
   - title: Channel-augmented joint transformation for transferable adversarial attacks
     link: "#"
     authors: <b>Zheng, Desheng</b>, Wuping Ke*, Xiaoyu Li, Shibin Zhang, Guangqiang Yin, Weizhong Qian, Yong Zhou, Fan Min, and Shan Yang
-    conference: Applied Intelligence, 2024. (CCF-C)
+    conference: Applied Intelligence, 2024.
 
   - title: Surge Fault Detection of Aeroengines Based on Fusion Neural Network
     link: "#"
@@ -338,7 +338,7 @@ publications:
   - title: An assertion graph based abstraction algorithm in GSTE and Its application
     link: "#"
     authors: <b>Zheng, Desheng</b>., Li, Xiaoyu., Yang, Guangwu., et al.
-    conference: Integration, 2018. (CCF-C)
+    conference: Integration, 2018.
 
   - title: An efficient algorithm for computing attractors of synchronous and asynchronous Boolean networks
     link: "#"
@@ -348,17 +348,17 @@ publications:
   - title: Harmful data enhanced anomaly detection for quasi-periodic multivariate time series
     link: "#"
     authors: Wang, Liyuan., Zhou, Yong., Ke, Wuping., <b>Zheng, Desheng*</b>., Min, F., & Li, H.
-    conference: Applied Intelligence, 2025. (CCF-C)
+    conference: Applied Intelligence, 2025.
 
   - title: An automatic segmentation framework of quasi-periodic time series through graph structure
     link: "#"
     authors: Tang, Xiaolan, <b>Desheng Zheng*</b>, Gebre S. Kebede, Zhengyu Li, Xiaoyu Li, Chao Lu, Lintao Li, Yong Zhou, and Shan Yang
-    conference: Applied Intelligence, 2023. (CCF-C)
+    conference: Applied Intelligence, 2023.
 
   - title: TADS Temporal Autoencoder Dynamic Series Framework for Unsupervised Anomaly Detection
     link: "#"
     authors: Li, Zhengyu; <b>Zheng, Desheng*</b>; Li, Lintao; He, Peilei; Liu, Ruibao; Qian, Xingyu; Yang, Shan
-    conference: 2023 INTERNATIONAL JOINT CONFERENCE ON NEURAL NETWORKS, IJCNN, 2023 (CCF-C)
+    conference: 2023 INTERNATIONAL JOINT CONFERENCE ON NEURAL NETWORKS, IJCNN, 2023
 
   - title: Adversarial Examples Generation Algorithm through DCGAN
     link: "#"
@@ -373,7 +373,7 @@ publications:
   - title: "TibSTR-Former: Multi-scale feature integration and attention mechanisms for Tibetan scene text recognition"
     link: "#"
     authors: Gyaltsan Lhundrub, Yong Zhou, Mohan Long, Wuping Ke, Geng Chen, Jianshu Wang, <b>Desheng Zheng</b>
-    conference: Journal of Visual Communication and Image Representation, 2026. (CCF-C)
+    conference: Journal of Visual Communication and Image Representation, 2026.
 
   - title: "HAQA: a hardware-guided and fidelity-aware strategy for efficient qubit mapping optimization"
     link: "#"
@@ -383,7 +383,7 @@ publications:
   - title: BP Neural Network–Based Kalman Filtering Method Under Multiple Cyberattacks
     link: "#"
     authors: Zijing Li, Keting Huang, Gang Wang, Zhuowei Liang, Yun Zhou, <b>Desheng Zheng</b>, Yaoxin Duan
-    conference: IET Signal Processing, 2026. (CCF-C)
+    conference: IET Signal Processing, 2026.
 
   - title: Synergistic antitumor effects of combined pembrolizumab and anlotinib via EGFR inhibition and tumor microenvironment remodeling in high-grade serous ovarian cancer
     link: "#"
@@ -403,7 +403,7 @@ publications:
   - title: RCA-SI A Rapid Consensus Algorithm for Swarm Intelligence in unstable network environments
     link: "#"
     authors: Zeng, Guangquan., Wan, Hu., Zhou, Yongchao., <b>Zheng, Desheng</b>., Li, Xiaoyu., & Shi, Chuang.
-    conference: JOURNAL OF NETWORK AND COMPUTER APPLICATIONS, 2025. (CCF-C)
+    conference: JOURNAL OF NETWORK AND COMPUTER APPLICATIONS, 2025.
 
   - title: Single-cell multiomics reveals a gene regulatory circuit driving leukemia cell differentiation
     link: "#"
@@ -413,7 +413,7 @@ publications:
   - title: Improving the transferability of adversarial examples with path tuning
     link: "#"
     authors: Li, Tianyu; Li, Xiaoyu*; Ke, Wuping; Tian, Xuwei; <b>Zheng, Desheng</b>; Lu, Chao
-    conference: APPLIED INTELLIGENCE, 2024 (CCF-C)
+    conference: APPLIED INTELLIGENCE, 2024
 
   - title: Density Functional Theory Study of Nanostructured Pd-C4N/XMoY (X, Y = S, Se, Te) Heterostructures for Oxygen Reduction, Oxygen Evolution, and Hydrogen Evolution Reactions
     link: "#"
@@ -558,22 +558,22 @@ publications:
   - title: CBA Circle-based Black-box Attack Method
     link: "#"
     authors: <b>Zheng, Desheng</b>., Zheng, Shuntian., Li, Xiaoyu., Yin, Hao., Wang, Cong.
-    conference: Computer Engineering, 2026 (CCF-T2)
+    conference: Computer Engineering, 2026
 
   - title: SBA Sphere-based Black-box Attack Method
     link: "#"
     authors: <b>Zheng, Desheng</b>., Tian, Ye., Ke, Wuping., Li, Xiaoyu., Yin, Hao.
-    conference: Journal of Computer Science and Exploration, 2025 (CCF-T2)
+    conference: Journal of Computer Science and Exploration, 2025
 
   - title: A Survey of Multivariate Time Series Clustering Algorithms
     link: "#"
     authors: <b>Zheng, Desheng</b>., Sun, Hanming., Wang, Liyuan., Duan, Yaoxin., Li, Xiaoyu.
-    conference: Journal of Computer Science and Exploration (CCF-T2)
+    conference: Journal of Computer Science and Exploration
 
   - title: Adversarial Attack Transferability Enhancement Algorithm Based on Input Channel Splitting
     link: "#"
     authors: <b>Zheng, Desheng</b>., Chen, Jixin., Zhou, Jing., Ke, Wuping., Lu, Chao.
-    conference: Computer Engineering (CCF-T2)
+    conference: Computer Engineering
 
   - title: Thoughts and Suggestions on Cultivating Cyberspace Security Talents
     link: "#"
@@ -598,7 +598,7 @@ publications:
   - title: Research on Intelligent Fault Diagnosis Model for Aero-Engine Surge
     link: "#"
     authors: Zhang, Kexin., <b>Zheng, Desheng</b>., Wu, Xinlong., Chen, Jixin.
-    conference: Computer Simulation (CCF-T3)
+    conference: Computer Simulation
 
   - title: Surge Fault Detection in Aero-Engines Based on Differential Privacy
     link: "#"
@@ -608,7 +608,7 @@ publications:
   - title: A U-Net Based Defense Model Against Adversarial Examples
     link: "#"
     authors: Lai, Yanling., Shi, Junfeng., Chen, Jixin., Bai, Hanli., Tang, Xiaolan., Deng, Biying., <b>Zheng, Desheng</b>.
-    conference: Computer Engineering (CCF-T2)
+    conference: Computer Engineering
 
 
 
