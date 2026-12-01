@@ -275,67 +275,80 @@ publications:
     authors: Zheng, Desheng, Wuping Ke*, Xiaoyu Li, Yaoxin Duan, Guangqiang Yin, and Fan Min
     conference: IEEE Transactions on Information Forensics and Security, 2025.
 
-  - title: Enhancing Adversarial Transferability by Resolving Gradient Conflicts in Multi-Input Transformations
-    link: "#"
-    authors: Zheng, Desheng., Tian, Ye., Zhou, Yong., Duan, Yaoxin., Min, Fan., & Ke, Wuping.
-    conference: Applied Soft Computing Journal, 2025. (Accepted)
-
-  - title: Transformer-based deep learning for predicting brain tumor recurrence using magnetic resonance imaging
-    link: "#"
-    authors: Zhou, Qiuyu., Tian, Xuwei., Feng, Meiling., Li, Lintao., Zheng, Desheng., & Li, Xiaoyu.
-    conference: Medical Physics, 2025.
-
-  - title: Large Language Models Meet Contrastive Learning Zero-Shot Emotion Recognition Across Languages
-    link: "#"
-    authors: Heqing Zou, Fengmao Lv, Desheng Zheng, Eng Siong Chng, Deepu Rajan
-    conference: ICME, 2025.
-
   - title: Efficiently maintaining the multilingual capacity of MCLIP in downstream cross-modal retrieval tasks
     link: "#"
     authors: Fengmao Lv, Jitong Lei, Guosheng Lin, Desheng Zheng, Jianyang Zhang, Tianrui Li
-    conference: NeurIPS, 2025, (Accepted)
+    conference: NeurIPS, 2025.
 
-  - title: Regression-based multisource conditional domain adaptation for policy outcome prediction
+  - title: Improving adversarial transferability with pre-deep search of initial momentum
     link: "#"
-    authors: Qi Chang, Caijia Zhu, Liang Wu, Wei Lan, Desheng Zheng, Fengmao Lv
-    conference: Neural Networks, 2026.
+    authors: Zheng, Desheng, Shuntian Zheng, Yong Zhou, Yaoxin Duan, Fan Min, and Wuping Ke
+    conference: Expert Systems with Applications, 2027.
 
-  - title: RCA-SI A Rapid Consensus Algorithm for Swarm Intelligence in unstable network environments
+  - title: Enhancing Adversarial Transferability by Resolving Gradient Conflicts in Multi-Input Transformations
     link: "#"
-    authors: Zeng, Guangquan., Wan, Hu., Zhou, Yongchao., Zheng, Desheng., Li, Xiaoyu., & Shi, Chuang.
-    conference: JOURNAL OF NETWORK AND COMPUTER APPLICATIONS, 2025.
-
-  - title: Single-cell multiomics reveals a gene regulatory circuit driving leukemia cell differentiation
-    link: "#"
-    authors: Tian, Xin., Zhang, Liuqingqing., Xiang, Guiqiyang., Tang, Yijia., Zhu, Ping., Yu, Shuting., Jiang, Fangying., Wang, Shuai., Wang, Jinzeng., Dai, Yao., Zheng, Desheng., et al.
-    conference: ONCOGENE, 2025.
-
-  - title: Harmful data enhanced anomaly detection for quasi-periodic multivariate time series
-    link: "#"
-    authors: Wang, Liyuan., Zhou, Yong., Ke, Wuping., Zheng, Ddsheng*., Min, F., & Li, H.
-    conference: Applied Intelligence, 2025.
-
-
-
-
-
-
-  - title: CGFMD CNN and GRU Based Framework for Malicious Domain Name Detection
-    link: "#"
-    authors: Ke, Wuping., Zheng, Desheng., Zhang, Chi., et al.
-    conference: International Conference on Artificial Intelligence and Security, 2022. (Best paper)
+    authors: Zheng, Desheng., Tian, Ye., Zhou, Yong., Duan, Yaoxin., Min, Fan., & Ke, Wuping.
+    conference: Applied Soft Computing Journal, 2026.
 
   - title: Improving the transferability of adversarial examples through neighborhood attribution
     link: "#"
     authors: Ke, Wuping, Desheng Zheng*, Xiaoyu Li, Yuanhang He, Tianyu Li, and Fan Min
     conference: Knowledge-Based Systems, 2024.
 
+  - title: Noise-robust multivariate time series anomaly detection via importance awareness
+    link: "#"
+    authors: Wuping Ke, Guowu Yang, Yan Du, Liyuan Wang, Fumin Feng, Shuhang Gu, Desheng Zheng
+    conference: Knowledge-Based Systems, 2026.
+
+  - title: Rethinking the Effect of Unimodal Labels in Multimodal Sentiment Analysis
+    link: "#"
+    authors: Lingli Zhang, Tianrui Li, Baiyu Lu, Junlin Fang, Desheng Zheng, Wei Zhou, Weide Liu, Fengmao Lv
+    conference: ACM Transactions on Multimedia Computing, Communications, and Applications, 2026.
+
+  - title: Regression-based multisource conditional domain adaptation for policy outcome prediction
+    link: "#"
+    authors: Qi Chang, Caijia Zhu, Liang Wu, Wei Lan, Desheng Zheng, Fengmao Lv
+    conference: Neural Networks, 2026.
+
+  - title: Large Language Models Meet Contrastive Learning Zero-Shot Emotion Recognition Across Languages
+    link: "#"
+    authors: Heqing Zou, Fengmao Lv, Desheng Zheng, Eng Siong Chng, Deepu Rajan
+    conference: ICME, 2025.
+
+  - title: "Automatic segmentation of target volume of breast radiotherapy on CT using MSR-UNet: A multicenter study"
+    link: "#"
+    authors: Zheng, Desheng, Jianshu Wang, Jiping Liu, Hangyu Yuan, Jingshuo Xue, Hai Zeng, Weijia Zhang, Xiaoyu Li, Jun Cai, and Xuwei Tian
+    conference: Applied Radiation and Isotopes, 2026.
+
   - title: Channel-augmented joint transformation for transferable adversarial attacks
     link: "#"
     authors: Zheng, Desheng, Wuping Ke*, Xiaoyu Li, Shibin Zhang, Guangqiang Yin, Weizhong Qian, Yong Zhou, Fan Min, and Shan Yang
     conference: Applied Intelligence, 2024.
 
+  - title: Surge Fault Detection of Aeroengines Based on Fusion Neural Network
+    link: "#"
+    authors: Zheng, Desheng; Tang, Xiaolan*; Wu, Xinlong; Zhang, Kexin; Lu, Chao; Tian, Lulu
+    conference: INTELLIGENT AUTOMATION AND SOFT COMPUTING, 2021
 
+  - title: An Efficient Bar Code Image Recognition Algorithm for Sorting System
+    link: "#"
+    authors: Zheng, Desheng*; Ran, Ziyong; Liu, Zhifeng; Li, Liang; Tian, Lulu
+    conference: CMC-COMPUTERS MATERIALS & CONTINUA, 2020
+
+  - title: An assertion graph based abstraction algorithm in GSTE and Its application
+    link: "#"
+    authors: Zheng, Desheng., Li, Xiaoyu., Yang, Guangwu., et al.
+    conference: Integration, 2018.
+
+  - title: An efficient algorithm for computing attractors of synchronous and asynchronous Boolean networks
+    link: "#"
+    authors: Zheng, Desheng., Yang, Guangwu., Li, Xiaoyu., et al.
+    conference: PloS one, 2013.
+
+  - title: Harmful data enhanced anomaly detection for quasi-periodic multivariate time series
+    link: "#"
+    authors: Wang, Liyuan., Zhou, Yong., Ke, Wuping., Zheng, Desheng*., Min, F., & Li, H.
+    conference: Applied Intelligence, 2025.
 
   - title: An automatic segmentation framework of quasi-periodic time series through graph structure
     link: "#"
@@ -347,14 +360,55 @@ publications:
     authors: Li, Zhengyu; Zheng, Desheng*; Li, Lintao; He, Peilei; Liu, Ruibao; Qian, Xingyu; Yang, Shan
     conference: 2023 INTERNATIONAL JOINT CONFERENCE ON NEURAL NETWORKS, IJCNN, 2023
 
-
-
-
-
-  - title: Automatic Selection Attacks Framework for Hard Label Black-Box Models
+  - title: Adversarial Examples Generation Algorithm through DCGAN
     link: "#"
-    authors: Liu, Xiaolei, Xiaoyu Li*, Desheng Zheng, Jiayu Bai, Yu Peng, and Shibin Zhang
-    conference: In IEEE INFOCOM 2022-IEEE Conference on Computer Communications Workshops, 2022.
+    authors: Deng, Biying; Ran, Ziyong; Chen, Jixin; Zheng, Desheng*; Yang, Qiao; Tian, Lulu
+    conference: INTELLIGENT AUTOMATION AND SOFT COMPUTING, 2021
+
+  - title: Applying Stack Bidirectional LSTM Model to Intrusion Detection
+    link: "#"
+    authors: Ran, Ziyong; Zheng, Desheng*; Lai, Yanling; Tian, Lulu
+    conference: CMC-COMPUTERS MATERIALS & CONTINUA, 2020
+
+  - title: "TibSTR-Former: Multi-scale feature integration and attention mechanisms for Tibetan scene text recognition"
+    link: "#"
+    authors: Gyaltsan Lhundrub, Yong Zhou, Mohan Long, Wuping Ke, Geng Chen, Jianshu Wang, Desheng Zheng
+    conference: Journal of Visual Communication and Image Representation, 2026.
+
+  - title: "HAQA: a hardware-guided and fidelity-aware strategy for efficient qubit mapping optimization"
+    link: "#"
+    authors: Wenjie Sun, Xiaoyu Li, Lianhui Yu, Zhigang Wang, Geng Chen, Desheng Zheng, Guowu Yang
+    conference: EPJ Quantum Technology, 2026.
+
+  - title: BP Neural Network–Based Kalman Filtering Method Under Multiple Cyberattacks
+    link: "#"
+    authors: Zijing Li, Keting Huang, Gang Wang, Zhuowei Liang, Yun Zhou, Desheng Zheng, Yaoxin Duan
+    conference: IET Signal Processing, 2026.
+
+  - title: Synergistic antitumor effects of combined pembrolizumab and anlotinib via EGFR inhibition and tumor microenvironment remodeling in high-grade serous ovarian cancer
+    link: "#"
+    authors: Yin, Xiaoyang., Zhang, Longxiao., Mu, Yidan., Li, Guangping., Li, Xiaoyu., Zheng, Desheng., Tian, Xuwei., et al.
+    conference: Frontiers in Oncology, 2026.
+
+  - title: "Sex- and age-specific musculoskeletal adverse events of isotretinoin: disproportionality analysis of the FAERS database combined with a clinical case series"
+    link: "#"
+    authors: Yidan Mu, Gang Xue, Wenjing Li, Guangping Li, Xiaoyue Du, Desheng Zheng, Man Jiang
+    conference: Frontiers in Pharmacology, 2026.
+
+  - title: Transformer-based deep learning for predicting brain tumor recurrence using magnetic resonance imaging
+    link: "#"
+    authors: Zhou, Qiuyu., Tian, Xuwei., Feng, Meiling., Li, Lintao., Zheng, Desheng., & Li, Xiaoyu.
+    conference: Medical Physics, 2025.
+
+  - title: RCA-SI A Rapid Consensus Algorithm for Swarm Intelligence in unstable network environments
+    link: "#"
+    authors: Zeng, Guangquan., Wan, Hu., Zhou, Yongchao., Zheng, Desheng., Li, Xiaoyu., & Shi, Chuang.
+    conference: JOURNAL OF NETWORK AND COMPUTER APPLICATIONS, 2025.
+
+  - title: Single-cell multiomics reveals a gene regulatory circuit driving leukemia cell differentiation
+    link: "#"
+    authors: Tian, Xin., Zhang, Liuqingqing., Xiang, Guiqiyang., Tang, Yijia., Zhu, Ping., Yu, Shuting., Jiang, Fangying., Wang, Shuai., Wang, Jinzeng., Dai, Yao., Zheng, Desheng., et al.
+    conference: ONCOGENE, 2025.
 
   - title: Improving the transferability of adversarial examples with path tuning
     link: "#"
@@ -396,73 +450,25 @@ publications:
     authors: Liu, Siying; Zheng, Desheng; Zhao, Lei; Zhao, Xiuyun; Chen, Xin*
     conference: LANGMUIR, 2023
 
-
-
-#  - title: Adversarial Examples Generation Algorithm through DCGAN
-#    link: "#"
-#    authors: Deng, Biying; Ran, Ziyong; Chen, Jixin; Zheng, Desheng*; Yang, Qiao; Tian, Lulu
-#    conference: INTELLIGENT AUTOMATION AND SOFT COMPUTING, 2021
-
-  - title: The Controllability of Quantum Correlation under Geometry and Entropy Discords
+  - title: Enhancing the Adversarial Transferability with Channel Decomposition
     link: "#"
-    authors: Li, Xiaoyu; Huang, Yiming; Zhu, Qinsheng*; Liu, Xusheng; Zheng, Desheng
-    conference: CMC-COMPUTERS MATERIALS & CONTINUA, 2021
-
-  - title: Surge Fault Detection of Aeroengines Based on Fusion Neural Network
-    link: "#"
-    authors: Zheng, Desheng; Tang, Xiaolan*; Wu, Xinlong; Zhang, Kexin; Lu, Chao; Tian, Lulu
-    conference: INTELLIGENT AUTOMATION AND SOFT COMPUTING, 2021
-
-  - title: Applying Stack Bidirectional LSTM Model to Intrusion Detection
-    link: "#"
-    authors: Ran, Ziyong; Zheng, Desheng*; Lai, Yanling; Tian, Lulu
-    conference: CMC-COMPUTERS MATERIALS & CONTINUA, 2020
+    authors: Lin, Bin; Gao, Fei; Zeng, Wenli; Chen, Jixin; Zhang, Cong; Zhu, Qinsheng; Zhou, Yong; Zheng, Desheng; Qiu, Qian; Yang, Shan
+    conference: COMPUTER SYSTEMS SCIENCE AND ENGINEERING, 2023
 
   - title: Aero-Engine Surge Fault Diagnosis Using Deep Neural Network
     link: "#"
     authors: Zhang, Kexin; Lin, Bin*; Chen, Jixin; Wu, Xinlong; Lu, Chao; Zheng, Desheng; Tian, Lulu
     conference: COMPUTER SYSTEMS SCIENCE AND ENGINEERING, 2022
 
-  - title: An Efficient Bar Code Image Recognition Algorithm for Sorting System
+  - title: The Controllability of Quantum Correlation under Geometry and Entropy Discords
     link: "#"
-    authors: Zheng, Desheng*; Ran, Ziyong; Liu, Zhifeng; Li, Liang; Tian, Lulu
-    conference: CMC-COMPUTERS MATERIALS & CONTINUA, 2020
-
-
-  - title: Single-cell multiomics reveals a gene regulatory circuit driving leukemia cell differentiation
-    link: "#"
-    authors: Tian, Xu., Zhang, Lin., Xiang, Guo., Desheng Zheng., et al.
-    conference: Oncogene, 2025.
-
-  - title: Delocalization State‐Stabilized Znδ+ Active Sites for Highly Selective and Durable CO2 Electroreduction
-    link: "#"
-    authors: Liu, Qiuwei., He, Bangling., Zheng, Desheng., et al.
-    conference: Small, 2024.
-
-  - title: A multistage hemiplegic lower-limb rehabilitation robot Design and gait trajectory planning
-    link: "#"
-    authors: Wang, Xin., Wang, Hui., Zhang, Bin., Desheng Zheng., et al.
-    conference: Sensors, 2024.
-
-  - title: MOF-based materials for electrochemical reduction of carbon dioxide
-    link: "#"
-    authors: Huang, Jingming., Zhang, Xiaodong., Huang, Jingyi., Desheng Zheng et al.
-    conference: Coordination Chemistry Reviews, 2023.
-
-  - title: An efficient bar code image recognition algorithm for sorting system
-    link: "#"
-    authors: Zheng, Desheng., Ran, Ziyong., Liu, Zhen., et al.
-    conference: Computers, Materials & Continua, 2020.
+    authors: Li, Xiaoyu; Huang, Yiming; Zhu, Qinsheng*; Liu, Xusheng; Zheng, Desheng
+    conference: CMC-COMPUTERS MATERIALS & CONTINUA, 2021
 
   - title: Researching the Link Between the Geometric and Rènyi Discord for Special Canonical Initial States Based on Neural Network Method
     link: "#"
     authors: Li, Xiaoyu., Zhu, Qinsheng., Meng, Qingguo., Desheng Zheng., et al.
     conference: Computers, Materials & Continua, 2019.
-
-  - title: An assertion graph based abstraction algorithm in GSTE and Its application
-    link: "#"
-    authors: Zheng, Desheng., Li, Xiaoyu., Yang, Guangwu., et al.
-    conference: Integration, 2018.
 
   - title: An efficient algorithm for computing fixed length attractors based on bounded model checking in synchronous Boolean networks with biochemical applications
     link: "#"
@@ -479,72 +485,130 @@ publications:
     authors: Xu, Ying., Yang, Guangwu., Chang, Zheng., Desheng Zheng., et al.
     conference: Journal of Applied Mathematics, 2014.
 
-  - title: An efficient algorithm for computing attractors of synchronous and asynchronous Boolean networks
+  - title: CGFMD CNN and GRU Based Framework for Malicious Domain Name Detection
     link: "#"
-    authors: Zheng, Desheng., Yang, Guangwu., Li, Xiaoyu., et al.
-    conference: PloS one, 2013.
+    authors: Ke, Wuping., Zheng, Desheng., Zhang, Chi., et al.
+    conference: International Conference on Artificial Intelligence and Security, 2022. (Best paper)
 
   - title: An algorithm to find cycles of biochemical systems
     link: "#"
     authors: Zheng, Desheng., Yang, Guangwu., Li, Xiaoyu., et al.
     conference: Proceedings of the 2013 International Conference on Information, Business and Education Technology (ICIBET 2013), 2013.
 
+  - title: A Structure-Aware Homotopy Continuation Method for Finding Bifurcation Points in Ising Optimization
+    link: "#"
+    authors: Wenjie Sun, Zhigang Wang, Jiaqi Hu, Desheng Zheng, Geng Chen, Lianhui Yu, Li Xie, Xiaoyu Li
+    conference: International Conference on Applied Mathematics, Modelling and Intelligent Computing (CAMMIC), 2026.
+
+  - title: "MATMATS-GAN: Generative Adversarial Networks with Multiple Attention Mechanisms for Anomaly Detection in Multivariate Time Series"
+    link: "#"
+    authors: Qingjie Chen, Guowu Yang, Liyuan Wang, Geng Chen, Yang Ke, Yuanhu Wu, Desheng Zheng
+    conference: International Conference on Computer Engineering and Networks (CENet 2025), Lecture Notes in Electrical Engineering, 2026.
+
+  - title: Analysis and Prediction of Medical Time Series Data Based on LSTM
+    link: "#"
+    authors: Gang Xue, Xuwei Tian, Yi Chen, Xiaoyu Li, Yaoxin Duan, Desheng Zheng
+    conference: International Conference on Computer Engineering and Networks (CENet 2025), Lecture Notes in Electrical Engineering, 2026.
+
+  - title: Multi-task Deep Learning for Predicting ARDS and Mechanical Ventilation in ICU Patients with Sepsis
+    link: "#"
+    authors: Lu Zhang, Yuanting Yang, Xuwei Tian, Meiling Feng, Tao Wang, Qiuyu Zhou, Hao Wu, Desheng Zheng, Yaoxin Duan
+    conference: International Conference on Computer Engineering and Networks (CENet 2025), Lecture Notes in Electrical Engineering, 2026.
+
+  - title: Automatic Selection Attacks Framework for Hard Label Black-Box Models
+    link: "#"
+    authors: Liu, Xiaolei, Xiaoyu Li*, Desheng Zheng, Jiayu Bai, Yu Peng, and Shibin Zhang
+    conference: In IEEE INFOCOM 2022-IEEE Conference on Computer Communications Workshops, 2022.
+
+  - title: Incomplete Image Completion through GAN
+    link: "#"
+    authors: Deng, Biying; Zheng, Desheng; Liu, Zhifeng; Lai, Yanling; Zhang, Zhihong
+    conference: Journal of Quantum Computing, 2021
+
+  - title: "VABox: A Virtualization-Based Analysis Framework of Virtualization-Obfuscated Packed Executables"
+    link: "#"
+    authors: Liu, Zhifeng; Zheng, Desheng; Wu, Xinlong; Chen, Jixin; Tang, Xiaolan; Ran, Ziyong
+    conference: International Conference on Artificial Intelligence and Security (ICAIS), 2021.
+
+  - title: Sentiment Analysis Using Deep Learning Approach
+    link: "#"
+    authors: Cen, Peng; Zhang, Kexin; Zheng, Desheng
+    conference: Journal on Artificial Intelligence, 2020
+
+  - title: Multi-Layer Graph Generative Model Using AutoEncoder for Recommendation Systems
+    link: "#"
+    authors: Quadri, Syed Falahuddin; Li, Xiaoyu; Zheng, Desheng; Aftab, Muhammad Umar; Huang, Yiming
+    conference: Journal on Big Data, 2019
+
+  - title: Logic Synthesis of Ternary Quantum Circuits with Minimal Qutrits
+    link: "#"
+    authors: Li, Xiaoyu; Yang, Guowu; Zheng, Desheng
+    conference: Journal of Computers, 2013
+
   - title: Synthesis of ternary non-reversible logic circuits
     link: "#"
     authors: Li, Xiaoyu., Yang, Guangwu., Zheng, Desheng.
     conference: IEEE Congress on Evolutionary Computation, 2010.
 
-
-
-  - title: A Static Malware Sample Generation Model Based on Automatic Perturbation Strategy
+  - title: Component-Based Model for Simulating the MMU CoProcessor
     link: "#"
-    authors: Wu, Xinlong., Zheng, Desheng., Li, Zhengyu., Wen, Dong., Yin, Guangqiang., Zhou, Yong.
-    conference: Computer Applications and Software
+    authors: Zhang, Xiuping; Yang, Guowu; Zheng, Desheng
+    conference: International Conference on Information Engineering and Computer Science (ICIECS), 2010.
 
   - title: CBA Circle-based Black-box Attack Method
     link: "#"
     authors: Zheng, Desheng., Zheng, Shuntian., Li, Xiaoyu., Yin, Hao., Wang, Cong.
-    conference: Computer Engineering
+    conference: Computer Engineering, 2026
 
   - title: SBA Sphere-based Black-box Attack Method
     link: "#"
     authors: Zheng, Desheng., Tian, Ye., Ke, Wuping., Li, Xiaoyu., Yin, Hao.
-    conference: Journal of Computer Science and Exploration
+    conference: Journal of Computer Science and Exploration, 2025
 
   - title: A Survey of Multivariate Time Series Clustering Algorithms
     link: "#"
     authors: Zheng, Desheng., Sun, Hanming., Wang, Liyuan., Duan, Yaoxin., Li, Xiaoyu.
     conference: Journal of Computer Science and Exploration
 
-  - title: Research on Intelligent Fault Diagnosis Model for Aero-Engine Surge
-    link: "#"
-    authors: Zhang, Kexin., Zheng, Desheng., Wu, Xinlong., Chen, Jixin.
-    conference: Computer Simulation
-
   - title: Adversarial Attack Transferability Enhancement Algorithm Based on Input Channel Splitting
     link: "#"
     authors: Zheng, Desheng., Chen, Jixin., Zhou, Jing., Ke, Wuping., Lu, Chao.
     conference: Computer Engineering
-
-  - title: Surge Fault Detection in Aero-Engines Based on Differential Privacy
-    link: "#"
-    authors: Cen, Peng., Zheng, Desheng., Lu, Chao.
-    conference: Gas Turbine Experiment and Research
 
   - title: Thoughts and Suggestions on Cultivating Cyberspace Security Talents
     link: "#"
     authors: Zheng, Desheng., Zhang, Kexin., Deng, Biying., Gong, Jie., Zhang, Xiaojun.
     conference: Education and Teaching Forum
 
-  - title: A U-Net Based Defense Model Against Adversarial Examples
-    link: "#"
-    authors: Lai, Yanling., Shi, Junfeng., Chen, Jixin., Bai, Hanli., Tang, Xiaolan., Deng, Biying., Zheng, Desheng.
-    conference: Computer Engineering
-
   - title: A DS-based PCA Fusion Scheme for Multi-source Information in Electronic Warfare
     link: "#"
     authors: Zheng, Desheng., Li, Xiaoyu., Cai, Jingye.
     conference: Journal of University of Electronic Science and Technology of China
+
+  - title: Efficacy of ARID1A Mutation in Predicting Immunotherapy Response in Gastric Adenocarcinoma and Establishment of a Predictive Model
+    link: "#"
+    authors: Mu, Yidan., Zhang, Lu., Hou, Helei., Zheng, Desheng., Jiang, Man.
+    conference: Journal of Precision Medicine, 2026
+
+  - title: A Static Malware Sample Generation Model Based on Automatic Perturbation Strategy
+    link: "#"
+    authors: Wu, Xinlong., Zheng, Desheng., Li, Zhengyu., Wen, Dong., Yin, Guangqiang., Zhou, Yong.
+    conference: Computer Applications and Software
+
+  - title: Research on Intelligent Fault Diagnosis Model for Aero-Engine Surge
+    link: "#"
+    authors: Zhang, Kexin., Zheng, Desheng., Wu, Xinlong., Chen, Jixin.
+    conference: Computer Simulation
+
+  - title: Surge Fault Detection in Aero-Engines Based on Differential Privacy
+    link: "#"
+    authors: Cen, Peng., Zheng, Desheng., Lu, Chao.
+    conference: Gas Turbine Experiment and Research
+
+  - title: A U-Net Based Defense Model Against Adversarial Examples
+    link: "#"
+    authors: Lai, Yanling., Shi, Junfeng., Chen, Jixin., Bai, Hanli., Tang, Xiaolan., Deng, Biying., Zheng, Desheng.
+    conference: Computer Engineering
 
 
 
